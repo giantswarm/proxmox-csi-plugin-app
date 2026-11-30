@@ -11,6 +11,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Update upstream proxmox-csi-plugin chart to v0.22.1.
 - Update architect to v10.19.0 (giantswarm/proxmox-csi-plugin-app#106)
+- Update upstream proxmox-csi-plugin chart to v0.23.0.
 
 ## [0.3.0] - 2026-11-09
 
