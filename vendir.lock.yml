@@ -2,10 +2,10 @@ apiVersion: vendir.k14s.io/v1alpha1
 directories:
 - contents:
   - git:
-      commitTitle: 'chore: release v0.22.1...'
-      sha: b3136484ee30bfd5e915a1457abd1e1c5b6c2806
+      commitTitle: 'chore: release v0.23.0...'
+      sha: 36a0a42bbea2779135a8074113e6d065111a8721
       tags:
-      - v0.22.1
+      - v0.23.0
     path: proxmox-csi-plugin
   path: vendor
 - contents:
